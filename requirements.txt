@@ -1,0 +1,8 @@
+torch
+torchvision
+open_clip_torch
+transformers==4.36.2
+pillow
+numpy
+easyocr
+matplotlib
